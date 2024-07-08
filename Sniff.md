@@ -21,7 +21,7 @@ Use `Adapter for loopback traffic capture`. Then set the Zigbee protocol filter:
 
 ### Custom handler
 
-You can provide a custom handler by writing a file `ezspMfglibRxHandler.mjs` in the data folder (location printed when starting `ember-zli`).
+You can provide a custom handler by writing it into the file `ezspMfglibRxHandler.mjs` in the data folder (location printed when starting `ember-zli`).
 
 Example:
 
