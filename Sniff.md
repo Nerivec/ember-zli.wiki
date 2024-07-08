@@ -17,7 +17,7 @@ Add the proper keys in `Edit > Preferences > Protocols > ZigBee > Pre-configured
 - The network key of the network you want to sniff:
   - In Zigbee2MQTT, the default key is `01:03:05:07:09:0B:0D:0F:00:02:04:06:08:0A:0C:0D`. If you changed the default/used `GENERATE` (recommended), you will need to locate the network key in your `coordinator_backup.json` file and separate every 2-character with `:` to get the same format. _Alternatively, you can find it in your `configuration.yaml` file and [convert it](https://www.zigbee2mqtt.io/advanced/zigbee/04_sniff_zigbee_traffic.html#_3-sniffing-traffic) (each number) to the same hexadecimal format._
 
-Use `Adapter for loopback traffic capture`. Then set the Zigbee protocol filter: `udp.port==17754`.
+Use `Adapter for loopback traffic capture`. Then set the Zigbee protocol filter: `udp.port==17754` (default ZEP port).
 
 ### Custom handler
 
