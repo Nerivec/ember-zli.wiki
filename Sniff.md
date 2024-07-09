@@ -4,7 +4,8 @@ Sniff Zigbee traffic (to Wireshark, to custom handler or just log in file).
 
 Start sniffing Zigbee traffic.
 
-If you decline sending to Wireshark, and no custom handler is provided, the data will be logged in the file.
+> [!NOTE]
+> If you decline sending to Wireshark, and no custom handler is provided, the raw data will be logged in the file.
 
 ### Sending to Wireshark
 
