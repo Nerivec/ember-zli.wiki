@@ -187,18 +187,15 @@ Create an [open coordinator backup](https://github.com/zigpy/open-coordinator-ba
 
 Restore an [open coordinator backup](https://github.com/zigpy/open-coordinator-backup) from the selected location. The final step of this process validates that the network in the backup now matches the network in the adapter.
 
-> [!TIP]
-> You will be asked to confirm if a network is already present in the adapter.
-
 > [!CAUTION]
-> This action cannot be undone.
+> This action cannot be undone after confirming.
 
 ## Leave network
 
 Leave the network saved in the adapter.
 
 > [!CAUTION]
-> This action cannot be undone.
+> This action cannot be undone after confirming.
 
 ## Backup NVM3 tokens
 
@@ -219,7 +216,7 @@ Restore NVM3 Zigbee tokens in the adapter from the selected location.
 Reset NVM3 Zigbee tokens in the adapter to factory defaults. Optionally exclude a few select tokens.
 
 > [!CAUTION]
-> This action cannot be undone.
+> This action cannot be undone after confirming.
 
 ## Get security info
 
