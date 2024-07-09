@@ -24,7 +24,7 @@ You will be asked to provide a GBL update file when entering this menu. This may
 Clear the entire NVM3 of the adapter.
 
 > [!CAUTION] 
-> This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup of the Zigbee tokens](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-nvm3-tokens) first, clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-nvm3-tokens), unless you really want to clear everything for good (to create a brand new network for example).
+> This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-network) first, clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-network), unless you really want to clear everything for good (to create a brand new network for example).
 
 ## Exit bootloader
 
