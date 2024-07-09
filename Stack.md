@@ -159,7 +159,8 @@ Channel 26: ••••••••••••••∙∙∙∙∙∙∙∙�
 
 Scan for existing Zigbee network around the adapter.
 
-Note: This picks up networks from all surrounding Zigbee nodes, meaning you will get reports for each device in range on the same network (with RSSI/LQI for each).
+> [!NOTE]
+> This picks up networks from all surrounding Zigbee nodes, meaning you will get reports for each device in range on the same network (with RSSI/LQI for each).
 
 Example:
 
@@ -186,23 +187,36 @@ Create an [open coordinator backup](https://github.com/zigpy/open-coordinator-ba
 
 Restore an [open coordinator backup](https://github.com/zigpy/open-coordinator-backup) from the selected location. You will be asked to confirm if a network is already present in the adapter. The final step of this process validates that the network in the backup now matches the network in the adapter.
 
+> [!CAUTION]
+> This action cannot be undone.
+
 ## Leave network
 
 Leave the network saved in the adapter.
+
+> [!CAUTION]
+> This action cannot be undone.
 
 ## Backup NVM3 tokens
 
 Backup the adapter's NVM3 Zigbee tokens to the selected location.
 
-Note: This will write the adapter's EUI64 in the backup, to be restored.
+> [!IMPORTANT]
+> This will write the adapter's EUI64 in the backup, to be restored.
 
 ## Restore NVM3 tokens
 
 Restore NVM3 Zigbee tokens in the adapter from the selected location.
 
+> [!CAUTION]
+> This action cannot be undone.
+
 ## Reset NVM3 tokens
 
 Reset NVM3 Zigbee tokens in the adapter to factory defaults. Optionally exclude a few select tokens.
+
+> [!CAUTION]
+> This action cannot be undone.
 
 ## Get security info
 
@@ -227,6 +241,7 @@ Repair possible issues in the adapter.
 
 Repair a EUI64 mismatch in different locations in the adapter.
 
-Note: Does nothing if your adapter is not affected.
-
 See https://github.com/zigpy/bellows/pull/577 for more details.
+
+> [!NOTE]
+> Does nothing if your adapter is not affected.
