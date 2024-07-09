@@ -36,9 +36,9 @@ Example:
  * @param rssi number The RSSI value associated with the packet
  * @param packetContents Buffer The content of the Zigbee packet
  */
-function handler(cmd, logger, linkQuality, rssi, packetContents) {
+function ezspMfglibRxHandler(cmd, logger, linkQuality, rssi, packetContents) {
     // do something here
 }
 
-export default handler;
+export default ezspMfglibRxHandler;
 ```
