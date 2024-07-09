@@ -185,7 +185,10 @@ Create an [open coordinator backup](https://github.com/zigpy/open-coordinator-ba
 
 ## Restore network
 
-Restore an [open coordinator backup](https://github.com/zigpy/open-coordinator-backup) from the selected location. You will be asked to confirm if a network is already present in the adapter. The final step of this process validates that the network in the backup now matches the network in the adapter.
+Restore an [open coordinator backup](https://github.com/zigpy/open-coordinator-backup) from the selected location. The final step of this process validates that the network in the backup now matches the network in the adapter.
+
+> [!TIP]
+> You will be asked to confirm if a network is already present in the adapter.
 
 > [!CAUTION]
 > This action cannot be undone.
