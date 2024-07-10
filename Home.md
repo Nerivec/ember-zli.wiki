@@ -5,25 +5,35 @@ Welcome to the ember-zli wiki!
 ## From NPM
 
 You will need to setup NodeJS (>= 18) and npm first.
+
 Then you can install `ember-zli`:
 ```bash
 npm install -g ember-zli
 ```
 
-`ember-zli` command then should be available globally.
+`ember-zli` command should then be available globally.
 
 ## From release tarballs
 
-You can find standalone tarballs in https://github.com/Nerivec/ember-zli/releases. Several architectures are supported. NodeJS is packed in, and should require no additional installation.
+You can find standalone tarballs in https://github.com/Nerivec/ember-zli/releases. Several architectures are supported. NodeJS is packed in, so these should require no additional installation.
 
 You can execute `ember-zli` inside the `bin` folder.
 
 > [!NOTE]
-> `*.tar.gz` and `*.tar.xz` contain the same data, just archived in a different format.
+> `*.tar.gz` and `*.tar.xz` contain the same data, just archived in different formats.
 
-> [!TIP]
-> You may see some errors while extracting the archive on Windows OS because it cannot create some symlinks. You should be able to safely ignore these.
+> [!IMPORTANT]
+> Windows OS: You may see some errors while extracting the archive because it cannot create some symbolic links. You should be able to safely ignore these.
+
+# Usage
+
+Most commands for `ember-zli` have/require no argument and instead rely on interactive menus that will ask for required information as necessary. Navigation is done through the usual keys in a command line program: UP/DOWN arrows, Y (yes), N (no), SPACEBAR (check/uncheck), ENTER (validate), etc.
+
+> [!NOTE]
+> Menus that alter the state of the EmberZNet stack may prompt for a restart after executing, to reload the stack.
 
 # Data folder
 
-The data folder is located in your home directory. Inside the `ember-zli` folder, you will find log files from previous/current executions, configuration files, and the various files saved in "default location" from commands.
+The data folder is located in your home directory.
+
+Inside the `ember-zli` folder, you will find log files from previous/current executions, configuration files, and the various files saved, from various menus, in "default location".
