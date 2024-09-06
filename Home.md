@@ -32,6 +32,9 @@ Most commands for `ember-zli` have/require no argument and instead rely on inter
 > [!NOTE]
 > Menus that alter the state of the EmberZNet stack may prompt for a restart after executing, to reload the stack.
 
+> [!IMPORTANT]
+> `ember-zli` uses the `ember` driver from `zigbee-herdsman` under the hood. As such, it roughly has the same firmware requirements as [Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/adapters/emberznet.html); firmware 7.4.x minimum.
+
 # Data folder
 
 The data folder is located in your home directory.
