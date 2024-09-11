@@ -20,6 +20,13 @@ Add the proper keys in `Edit > Preferences > Protocols > ZigBee > Pre-configured
 
 Use `Adapter for loopback traffic capture`. Then set the Zigbee protocol filter: `udp.port==17754` (default ZEP port).
 
+### Sending to PCAP file
+
+The sniff data is written to a PCAP file for later use or easy sharing (no need to install/setup Wireshark).
+
+> [!TIP]
+> [PCAP files](https://en.wikipedia.org/wiki/Pcap) can be opened with Wireshark and other network tools.
+
 ### Custom handler
 
 You can provide a custom handler by writing it into the file `ezspMfglibRxHandler.mjs` in the data folder (location printed when starting `ember-zli`).
