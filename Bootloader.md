@@ -3,7 +3,7 @@ Interact with the Gecko bootloader in the adapter.
 _As of v2.2.0, the bootloader can be entered from either NCP or RCP firmware._
 
 > [!TIP]
-> If your adapter refuses to enter the bootloader when using this command, you may need to use the dedicated button (if any) to force it. You can also try the `-r` flag with the command (only works for [supported devices](https://github.com/Nerivec/ember-zli?tab=readme-ov-file#ember-zli-bootloader)).
+> If your adapter refuses to enter the bootloader when using this command, you may need to use the dedicated button (if any) to force it. The 'Force Reset' option (prompt only available for supported adapters) can also force the adapter to enter the bootloader.
 
 ## Get info
 
