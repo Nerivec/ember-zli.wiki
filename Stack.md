@@ -117,13 +117,23 @@ Print the current network information, if any.
 Example:
 
 ```
-Node EUI64=0xe0798dff12345678 type=COORDINATOR.
+Node EUI64=0xe0798dfffe712345 type=COORDINATOR.
 Network parameters:
-  - PAN ID: 24404
-  - Extended PAN ID: 118,185,136,236,199,244,246,85
+  - PAN ID: 49050 (0xBF9A)
+  - Extended PAN ID: 231,167,10,89,112,86,25,20
   - Radio Channel: 20
-  - Radio Power: 5 dBm
+  - Radio Power: 20 dBm
   - Preferred Channels: 11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26
+Network key info:
+  - Set? yes
+  - Sequence Number: 0
+  - Frame Counter: 4097
+  - Alt Set? no
+  - Alt Sequence Number: 0
+Trust Center link key info:
+  - Properties: HAS_OUTGOING_FRAME_COUNTER|HAS_PARTNER_EUI64|IS_AUTHORIZED
+  - Incoming Frame Counter: 0
+  - Outgoing Frame Counter: 0
 ```
 
 ## Scan network
@@ -244,6 +254,39 @@ ZLL Preconfigured Key: 00000000000000000000000000000000
 Green Power Proxy Table Key: ffffffffffffffffffffffffffffffff
 Green Power Sink Table Key: 00209c0e002009000114010800000000
 ```
+
+## Zigbee2MQTT Onboard (auto configuration)
+
+Creates a new network with "ideal" parameters on the adapter, and writes a `configuration.yaml` file to use with [Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/configuration/).
+
+Scans for unused PAN ID and channel (configurable), then forms the new network on the adapter, and finally writes the corresponding starter YAML configuration file (you will be prompted for extra details to complete this step).
+
+Example written configuration:
+```yaml
+mqtt:
+    base_topic: zigbee2mqtt
+    server: mqtt://localhost:1883
+serial:
+    adapter: ember
+    baudrate: 115200
+    port: COM3
+    rtscts: false
+advanced:
+    log_level: info
+    pan_id: 49050
+    ext_pan_id: [231,167,10,89,112,86,25,20]
+    network_key: [225,214,40,219,169,230,136,32,115,154,205,223,214,134,156,55]
+    channel: 20
+    transmit_power: 20
+frontend: true
+homeassistant: false
+```
+
+> [!CAUTION]
+> This action cannot be undone after confirming.
+
+> [!IMPORTANT]
+> The written `configuration.yaml` file contains the information gathered by Ember ZLI. It may require adjustments, particularly if you are going to use the adapter on a different machine (port).
 
 ## Repairs
 
