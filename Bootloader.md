@@ -23,7 +23,7 @@ You will be asked to provide a GBL update file when entering this menu. This may
 
 ## Clear NVM3
 
-Clear the entire NVM3 of the adapter (only for supported adapters).
+Clear the entire NVM3 of the adapter (menu only available for supported adapters).
 
 > [!CAUTION] 
 > This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-network) first, clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-network), unless you really want to clear everything for good (to create a brand new network for example).
