@@ -17,9 +17,11 @@ Gecko Bootloader v1.12.00.
 
 ## Update firmware
 
-Update the adapter's firwmare. Both upgrade and downgrade are supported.
+Update the adapter's firmware. Both upgrade and downgrade are supported.
 
 You will be asked to provide a GBL update file when entering this menu. This may be from the pre-defined list (based on the adapter model you previously selected), a URL, or a file in the data folder.
+
+You can also upgrade the bootloader itself with this menu.
 
 ## Clear NVM3
 
