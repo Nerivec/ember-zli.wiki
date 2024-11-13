@@ -34,3 +34,12 @@ Clear the entire NVM3 of the adapter (menu only available for supported adapters
 ## Exit bootloader
 
 Exit the bootloader and let the EmberZNet stack run.
+
+## [Experimental] Bricked or misbehaving adapters
+
+Special GBL firmware files have been crafted to flash onto problem adapters to try to recover them without requiring access to specialty hardware.
+
+See https://github.com/Nerivec/silabs-firmware-recovery for more details.
+
+> [!CAUTION]
+> Be sure to read the entire README in the above link before proceeding. These operations cannot be reversed, and may further damage your adapter if improperly handled.
