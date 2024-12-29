@@ -40,3 +40,8 @@ Most commands for `ember-zli` have/require no argument and instead rely on inter
 The data folder is located in your home directory.
 
 Inside the `ember-zli` folder, you will find log files from previous/current executions, configuration files, and the various files saved, from various menus, in "default location".
+
+# Serial drivers
+
+- CH9102: https://www.wch-ic.com/search?q=CH9102&t=downloads
+- CP210x: https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads
