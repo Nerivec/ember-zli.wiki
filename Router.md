@@ -3,6 +3,9 @@ Use a coordinator firmware as a router and interact with the joined network. Men
 > [!WARNING]
 > Work in progress
 
+> [!IMPORTANT]
+> This is meant to be used with a coordinator firmware, **not a router firmware**.
+
 > [!TIP]
 > If you exit `ember-zli` after joining a network, the adapter will remain a router on the network as long as it has power. Use [Rejoin network](https://github.com/Nerivec/ember-zli/wiki/Router#rejoin-network) when starting `ember-zli` again to get access to other menus. 
 
