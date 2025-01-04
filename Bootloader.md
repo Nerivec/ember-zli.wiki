@@ -26,20 +26,25 @@ You will be asked to provide a GBL update file when entering this menu. This may
 
 ## Clear NVM3
 
-Clear the entire NVM3 of the adapter (menu only available for supported adapters).
+Clear the entire NVM3 of the adapter.
+
+See https://github.com/Nerivec/silabs-firmware-recovery?tab=readme-ov-file#nvm3-clear for more details.
 
 > [!CAUTION] 
-> This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-network) first, clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-network), unless you really want to clear everything for good (to create a brand new network for example).
+> Read the above link first! This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-network) first, clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-network), unless you really want to clear everything for good (to create a brand new network for example).
+
+## Clear APP
+
+Clear the entire APP of the adapter. This effectively erases the entire firmware. _Should only be used to try to recover bricked adapters._
+
+See https://github.com/Nerivec/silabs-firmware-recovery?tab=readme-ov-file#app-clear for more details.
+
+> [!CAUTION] 
+> Read the above link first! This will erase any network (and associated configuration) present in the adapter. It will take a lot longer than flashing a regular firmware, make sure you have a stable connection before starting.
+
+> [!IMPORTANT]
+> You MUST flash a new firmware afterwards. The adapter will remain in bootloader until you do.
 
 ## Exit bootloader
 
 Exit the bootloader and let the EmberZNet stack run.
-
-## [Experimental] Bricked or misbehaving adapters
-
-Special GBL firmware files have been crafted to flash onto problem adapters to try to recover them without requiring access to specialty hardware.
-
-See https://github.com/Nerivec/silabs-firmware-recovery for more details.
-
-> [!CAUTION]
-> Be sure to read the entire README in the above link before proceeding. These operations cannot be reversed, and may further damage your adapter if improperly handled.
