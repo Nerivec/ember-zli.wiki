@@ -278,15 +278,17 @@ advanced:
     network_key: [225,214,40,219,169,230,136,32,115,154,205,223,214,134,156,55]
     channel: 20
     transmit_power: 20
-frontend: true
-homeassistant: false
+frontend:
+    enabled: true
+homeassistant:
+    enabled: false
 ```
 
 > [!CAUTION]
 > This action cannot be undone after confirming.
 
 > [!IMPORTANT]
-> The written `configuration.yaml` file contains the information gathered by Ember ZLI. It may require adjustments, particularly if you are going to use the adapter on a different machine (port).
+> The written `configuration.yaml` file contains the information gathered by Ember ZLI. It may require adjustments, particularly if you are going to use the adapter on a different machine (port). The format is intended for Zigbee2MQTT >= 2.0.0 (Ember ZLI >= v2.10.1).
 
 ## Repairs
 
