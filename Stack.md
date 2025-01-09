@@ -288,7 +288,10 @@ homeassistant:
 > This action cannot be undone after confirming.
 
 > [!IMPORTANT]
-> The written `configuration.yaml` file contains the information gathered by Ember ZLI. It may require adjustments, particularly if you are going to use the adapter on a different machine (port). The format is intended for Zigbee2MQTT >= 2.0.0 (Ember ZLI >= v2.10.1).
+> The written `configuration.yaml` file contains the information gathered by Ember ZLI. It may require adjustments, particularly if you are going to use the adapter on a different machine (port).
+
+> [!IMPORTANT]
+> The format is intended for Zigbee2MQTT >= 2.0.0 (Ember ZLI >= v2.10.1). Make sure to add the current settings `version` that your Zigbee2MQTT version is using to prevent settings migrations from triggering (might as well avoid it). This can be checked in the `configuration.example.yaml` in [Zigbee2MQTT repository](https://github.com/Koenkk/zigbee2mqtt/blob/master/data/configuration.example.yaml#L2).
 
 ## Repairs
 
