@@ -25,7 +25,7 @@ Use `Adapter for loopback traffic capture`. Then set the Zigbee protocol filter:
 The sniff data is written to a PCAP file for later use or easy sharing (no need to install/setup Wireshark).
 
 > [!TIP]
-> [PCAP files](https://en.wikipedia.org/wiki/Pcap) can be opened with Wireshark and other network tools.
+> [PCAP files](https://en.wikipedia.org/wiki/Pcap) can be opened with Wireshark and other network tools. _This is usually the preferred format if you wish to share a sniff for debugging purposes!_
 
 ### Custom handler
 
