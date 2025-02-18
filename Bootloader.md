@@ -33,6 +33,9 @@ See https://github.com/Nerivec/silabs-firmware-recovery?tab=readme-ov-file#nvm3-
 > [!CAUTION] 
 > Read the above link first! This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-network) first, clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-network), unless you really want to clear everything for good (to create a brand new network for example).
 
+> [!TIP]
+> It is recommended to clear NVM3 when changing firmware type (going from NCP to Router for example).
+
 ## Clear APP
 
 Clear the entire APP of the adapter. This effectively erases the entire firmware. _Should only be used to try to recover bricked adapters._
