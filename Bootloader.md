@@ -1,6 +1,9 @@
 Interact with the Gecko bootloader in the adapter.
 
-_As of v2.2.0, the bootloader can be entered from either NCP or RCP firmware._
+The bootloader can be entered from the following firmware (if not using dedicated button):
+- EmberZNet NCP (a.k.a. zigbee_ncp, ncp-uart-hw, EZSP NCP)
+- OpenThread RCP (a.k.a. openthread_rcp, ot-rcp)
+- Multiprotocol RCP (a.k.a. rcp-uart-802154)
 
 > [!TIP]
 > If your adapter refuses to enter the bootloader when using this command, you may need to use the dedicated button (if any) to force it. The 'Force Reset' option (prompt only available for supported adapters) can also force the adapter to enter the bootloader.
