@@ -1,7 +1,7 @@
 Use a coordinator firmware as a router and interact with the joined network. Menus will be enabled/disabled automatically based on the current state.
 
 > [!WARNING]
-> Work in progress
+> For long-term use, using a router firmware is recommended: https://github.com/Nerivec/silabs-firmware-builder/releases
 
 > [!IMPORTANT]
 > This is meant to be used with a coordinator firmware, **not a router firmware**.
