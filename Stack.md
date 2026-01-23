@@ -231,7 +231,7 @@ Reset NVM3 Zigbee tokens in the adapter to factory defaults. Optionally exclude 
 ## Write EUI64 NVM3 token
 
 Write the given EUI64 (IEEE) for the adapter in the NVM3. The written value will be used as an alternative to the factory default EUI64 and will allow to migrate from one adapter to another without having to rebuild the network from scratch. You will be presented with two options:
-- Use a network backup file (`coordinator_backup.json`) from Zigbee2MQTT or Ember ZLI. The value saved in the file will be converted to the proper format automatically. _Be careful if you have started the network with the new adapter without doing this first, a new backup will be written, hence, the EUI64 will no longer be that of the old adapter._
+- Use a network backup file (`coordinator_backup.json`) from Zigbee2MQTT or Ember ZLI. The value saved in the file will be converted to the proper format automatically. _Be careful if you have started the network with the new adapter without doing this first, a new backup will have been written, hence, the EUI64 will no longer be that of the old adapter. If that happens, you can get it from previous logs, you should see it during the startup sequence (e.g. `zh:ember: [INIT] Network Ready! {"eui64":"0x10293e4f5e677d81"`._
 - Enter the EUI64 manually. The expected format is the same used by Zigbee2MQTT: `0x1122334455667788`.
 
 > [!IMPORTANT]
