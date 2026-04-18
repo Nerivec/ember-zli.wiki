@@ -34,7 +34,7 @@ Clear the entire NVM3 of the adapter.
 See https://github.com/Nerivec/silabs-firmware-recovery?tab=readme-ov-file#nvm3-clear for more details.
 
 > [!CAUTION] 
-> Read the above link first! This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-network) first, clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-network), unless you really want to clear everything for good (to create a brand new network for example).
+> Read the above link first! This will erase any network (and associated configuration) present in the adapter. It is recommended you [do a backup](https://github.com/Nerivec/ember-zli/wiki/Stack#backup-network) first (or ensure you have one from Zigbee2MQTT), clear the NVM3, then [restore your backup](https://github.com/Nerivec/ember-zli/wiki/Stack#restore-network) (Zigbee2MQTT will do that automatically on start if needed), unless you really want to clear everything for good (to create a brand new network for example).
 
 > [!TIP]
 > It is recommended to clear NVM3 when changing firmware type (going from NCP to Router for example).
