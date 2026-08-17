@@ -4,7 +4,7 @@ Welcome to the ember-zli wiki!
 
 ## From NPM
 
-You will need to setup NodeJS (>= 20.15.0) and npm first.
+You will need to setup NodeJS (>= 22.22.0) and npm first.
 
 Then you can install `ember-zli`:
 ```bash
