@@ -37,7 +37,8 @@ Most commands for `ember-zli` have/require no argument and instead rely on inter
 
 # Data folder
 
-The data folder is located in your home directory by default. You can change that path with the environment variable `EMBER_ZLI_DATA_DIR`.
+The data folder is located in your home directory by default.
+You can change that path with the environment variable `EMBER_ZLI_DATA_DIR`.
 
 Inside the `ember-zli` folder, you will find log files from previous/current executions, configuration files, and the various files saved, from various menus, in "default location".
 
